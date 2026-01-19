@@ -20,9 +20,9 @@ A simple authentication client built with React. This system demonstrates basic 
 ## Tech Stack
 
 - **Frontend:** React, React Router, React Hook Form
-- **State & Forms:** React Hook Form
+- **State & Forms:** React Hook Form, Jwt Decode
 - **HTTP Requests:** Tanstack Query & Axios
-- **UI Components:** Tailwind CSS
+- **UI Components:** Tailwind CSS, React Toastify, Motion.dev
 - **Icons:** Lucide React
 
 ---
