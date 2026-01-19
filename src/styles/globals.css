@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-black: #000;
+  --color-blue: #0d6efd;
+  --color-blue-hover: #0257d5;
+  --color-grey: #4c4d4d;
+  --color-grey-light: rgba(33, 37, 41, 0.75);
+  --color-border: #dae1e3;
+  --color-border-2: #80bdff;
+
+  --breakpoint-custom-tablet-lg: 75em;
+  --breakpoint-custom-tablet-md: 62.5em;
+  --breakpoint-custom-tablet-sm: 48em;
+
+  --breakpoint-custom-mobile: 31.25em;
+}
+
+@layer base {
+  html {
+    font-size: 65%;
+  }
+  /* 
+  @media only screen and (max-width: 75em) {
+    html {
+      font-size: 60%;
+    }
+  } */
+
+  body {
+    font-family: "Poppins", sans-serif;
+  }
+  button {
+    cursor: pointer;
+  }
+}
